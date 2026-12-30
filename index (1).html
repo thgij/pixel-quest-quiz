@@ -1,0 +1,499 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Pixel Quest Quiz</title><link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&display=swap" rel="stylesheet"><link rel="stylesheet" href="style.css"></head><body><form>
+<input type="checkbox" id="go"><section id="start"><h1>Pixel Quest Quiz</h1><p>5 quests. One champion.</p><label for="go" class="btn big">Press start</label></section><main>
+<section id="menu"><h2>Choose your avatar</h2><div class="row"><input type="radio" name="av" id="av0" class="" checked><label for="av0" class="btn">🥷 Ninja</label><input type="radio" name="av" id="av1" class=""><label for="av1" class="btn">🧙 Wizard</label><input type="radio" name="av" id="av2" class=""><label for="av2" class="btn">🤖 Robot</label><input type="radio" name="av" id="av3" class=""><label for="av3" class="btn">👾 Alien</label></div><h2>Choose mode</h2><div class="row"><input type="radio" name="mode" id="Easy" class=""><label for="Easy" class="btn Easy">Easy</label><input type="radio" name="mode" id="Medium" class=""><label for="Medium" class="btn Medium">Medium</label><input type="radio" name="mode" id="Hard" class=""><label for="Hard" class="btn Hard">Hard</label><input type="radio" name="mode" id="Nightmare" class=""><label for="Nightmare" class="btn Nightmare">Nightmare</label></div><div id="sets"><h2>Choose set</h2><div class="row"><input type="radio" name="set" id="set1" class=""><label for="set1" class="btn">Set 1</label><input type="radio" name="set" id="set2" class=""><label for="set2" class="btn">Set 2</label><input type="radio" name="set" id="set3" class=""><label for="set3" class="btn">Set 3</label></div></div></section>
+<section class="quiz" id="qEasy1"><h2 class="Easy">Easy, set 1</h2>
+<fieldset class="q"><legend>Quest 1</legend><p>Who is Mario's brother?</p>
+<input type="radio" name="Easy1-1" id="Easy1-1-0" class="a x"><label for="Easy1-1-0" class="opt">Wario</label>
+<input type="radio" name="Easy1-1" id="Easy1-1-1" class="a ok"><label for="Easy1-1-1" class="opt">Luigi</label>
+<input type="radio" name="Easy1-1" id="Easy1-1-2" class="a x"><label for="Easy1-1-2" class="opt">Toad</label>
+<input type="radio" name="Easy1-1" id="Easy1-1-3" class="a "><label for="Easy1-1-3" class="opt">Yoshi</label>
+<div class="perks"><input type="checkbox" class="f" id="fEasy1-1"><label for="fEasy1-1" class="perk">🎯 50:50</label><input type="checkbox" class="t" id="tEasy1-1"><label for="tEasy1-1" class="perk">💡 Hint</label></div><p class="hint">He wears green</p></fieldset>
+<fieldset class="q"><legend>Quest 2</legend><p>Who makes the PlayStation?</p>
+<input type="radio" name="Easy1-2" id="Easy1-2-0" class="a x"><label for="Easy1-2-0" class="opt">Sega</label>
+<input type="radio" name="Easy1-2" id="Easy1-2-1" class="a ok"><label for="Easy1-2-1" class="opt">Sony</label>
+<input type="radio" name="Easy1-2" id="Easy1-2-2" class="a x"><label for="Easy1-2-2" class="opt">Microsoft</label>
+<input type="radio" name="Easy1-2" id="Easy1-2-3" class="a "><label for="Easy1-2-3" class="opt">Nintendo</label>
+<div class="perks"><input type="checkbox" class="f" id="fEasy1-2"><label for="fEasy1-2" class="perk">🎯 50:50</label><input type="checkbox" class="t" id="tEasy1-2"><label for="tEasy1-2" class="perk">💡 Hint</label></div><p class="hint">Also famous for TVs</p></fieldset>
+<fieldset class="q"><legend>Quest 3</legend><p>What type is Pikachu?</p>
+<input type="radio" name="Easy1-3" id="Easy1-3-0" class="a "><label for="Easy1-3-0" class="opt">Water</label>
+<input type="radio" name="Easy1-3" id="Easy1-3-1" class="a x"><label for="Easy1-3-1" class="opt">Fire</label>
+<input type="radio" name="Easy1-3" id="Easy1-3-2" class="a x"><label for="Easy1-3-2" class="opt">Grass</label>
+<input type="radio" name="Easy1-3" id="Easy1-3-3" class="a ok"><label for="Easy1-3-3" class="opt">Electric</label>
+<div class="perks"><input type="checkbox" class="f" id="fEasy1-3"><label for="fEasy1-3" class="perk">🎯 50:50</label><input type="checkbox" class="t" id="tEasy1-3"><label for="tEasy1-3" class="perk">💡 Hint</label></div><p class="hint">Think of lightning</p></fieldset>
+<fieldset class="q"><legend>Quest 4</legend><p>Who makes the Xbox?</p>
+<input type="radio" name="Easy1-4" id="Easy1-4-0" class="a x"><label for="Easy1-4-0" class="opt">Apple</label>
+<input type="radio" name="Easy1-4" id="Easy1-4-1" class="a "><label for="Easy1-4-1" class="opt">Sega</label>
+<input type="radio" name="Easy1-4" id="Easy1-4-2" class="a ok"><label for="Easy1-4-2" class="opt">Microsoft</label>
+<input type="radio" name="Easy1-4" id="Easy1-4-3" class="a x"><label for="Easy1-4-3" class="opt">Sony</label>
+<div class="perks"><input type="checkbox" class="f" id="fEasy1-4"><label for="fEasy1-4" class="perk">🎯 50:50</label><input type="checkbox" class="t" id="tEasy1-4"><label for="tEasy1-4" class="perk">💡 Hint</label></div><p class="hint">The Windows company</p></fieldset>
+<fieldset class="q"><legend>Quest 5</legend><p>What colour is Pac-Man?</p>
+<input type="radio" name="Easy1-5" id="Easy1-5-0" class="a x"><label for="Easy1-5-0" class="opt">Green</label>
+<input type="radio" name="Easy1-5" id="Easy1-5-1" class="a ok"><label for="Easy1-5-1" class="opt">Yellow</label>
+<input type="radio" name="Easy1-5" id="Easy1-5-2" class="a "><label for="Easy1-5-2" class="opt">Blue</label>
+<input type="radio" name="Easy1-5" id="Easy1-5-3" class="a x"><label for="Easy1-5-3" class="opt">Red</label>
+<div class="perks"><input type="checkbox" class="f" id="fEasy1-5"><label for="fEasy1-5" class="perk">🎯 50:50</label><input type="checkbox" class="t" id="tEasy1-5"><label for="tEasy1-5" class="perk">💡 Hint</label></div><p class="hint">Like the sun</p></fieldset>
+<div class="result"><h3>Player profile</h3><p class="who"><span class="p0">🥷 Ninja</span><span class="p1">🧙 Wizard</span><span class="p2">🤖 Robot</span><span class="p3">👾 Alien</span></p><p class="score">Score: </p><p class="rank">Rank: </p><ul>
+<li class="first"><b>🩸 First Blood</b> Get quest 1 right</li>
+<li class="boss"><b>👹 Boss Slayer</b> Get quest 5 right</li>
+<li class="pure"><b>🧠 Pure Skill</b> Use no perks</li>
+<li class="champ"><b>👑 Pixel Champion</b> Score 5/5</li>
+<li class="champ"><b>🌱 Easy Breezy</b> Score 5/5 on Easy</li>
+<li class="untouch"><b>⚡ Untouchable</b> 5/5 with no perks</li>
+<li class="sharp"><b>🎯 Sharpshooter</b> Right answer after 50:50</li>
+<li class="never"><b>💪 Never Give Up</b> Finish with 0/5</li>
+</ul></div><p class="todo">Answer all 5 quests to see your profile.</p><button type="reset" class="btn">Play again</button></section>
+<section class="quiz" id="qEasy2"><h2 class="Easy">Easy, set 2</h2>
+<fieldset class="q"><legend>Quest 1</legend><p>Sonic is a...</p>
+<input type="radio" name="Easy2-1" id="Easy2-1-0" class="a "><label for="Easy2-1-0" class="opt">Fox</label>
+<input type="radio" name="Easy2-1" id="Easy2-1-1" class="a x"><label for="Easy2-1-1" class="opt">Rabbit</label>
+<input type="radio" name="Easy2-1" id="Easy2-1-2" class="a x"><label for="Easy2-1-2" class="opt">Cat</label>
+<input type="radio" name="Easy2-1" id="Easy2-1-3" class="a ok"><label for="Easy2-1-3" class="opt">Hedgehog</label>
+<div class="perks"><input type="checkbox" class="f" id="fEasy2-1"><label for="fEasy2-1" class="perk">🎯 50:50</label><input type="checkbox" class="t" id="tEasy2-1"><label for="tEasy2-1" class="perk">💡 Hint</label></div><p class="hint">He has spines</p></fieldset>
+<fieldset class="q"><legend>Quest 2</legend><p>Which Minecraft mob explodes?</p>
+<input type="radio" name="Easy2-2" id="Easy2-2-0" class="a x"><label for="Easy2-2-0" class="opt">Cow</label>
+<input type="radio" name="Easy2-2" id="Easy2-2-1" class="a ok"><label for="Easy2-2-1" class="opt">Creeper</label>
+<input type="radio" name="Easy2-2" id="Easy2-2-2" class="a x"><label for="Easy2-2-2" class="opt">Zombie</label>
+<input type="radio" name="Easy2-2" id="Easy2-2-3" class="a "><label for="Easy2-2-3" class="opt">Pig</label>
+<div class="perks"><input type="checkbox" class="f" id="fEasy2-2"><label for="fEasy2-2" class="perk">🎯 50:50</label><input type="checkbox" class="t" id="tEasy2-2"><label for="tEasy2-2" class="perk">💡 Hint</label></div><p class="hint">It is green and hisses</p></fieldset>
+<fieldset class="q"><legend>Quest 3</legend><p>Who is Mario's dinosaur friend?</p>
+<input type="radio" name="Easy2-3" id="Easy2-3-0" class="a x"><label for="Easy2-3-0" class="opt">Toad</label>
+<input type="radio" name="Easy2-3" id="Easy2-3-1" class="a ok"><label for="Easy2-3-1" class="opt">Yoshi</label>
+<input type="radio" name="Easy2-3" id="Easy2-3-2" class="a x"><label for="Easy2-3-2" class="opt">Koopa</label>
+<input type="radio" name="Easy2-3" id="Easy2-3-3" class="a "><label for="Easy2-3-3" class="opt">Bowser</label>
+<div class="perks"><input type="checkbox" class="f" id="fEasy2-3"><label for="fEasy2-3" class="perk">🎯 50:50</label><input type="checkbox" class="t" id="tEasy2-3"><label for="tEasy2-3" class="perk">💡 Hint</label></div><p class="hint">Mario rides him</p></fieldset>
+<fieldset class="q"><legend>Quest 4</legend><p>Who is the hidden enemy in Among Us?</p>
+<input type="radio" name="Easy2-4" id="Easy2-4-0" class="a x"><label for="Easy2-4-0" class="opt">Spy</label>
+<input type="radio" name="Easy2-4" id="Easy2-4-1" class="a x"><label for="Easy2-4-1" class="opt">Thief</label>
+<input type="radio" name="Easy2-4" id="Easy2-4-2" class="a ok"><label for="Easy2-4-2" class="opt">Impostor</label>
+<input type="radio" name="Easy2-4" id="Easy2-4-3" class="a "><label for="Easy2-4-3" class="opt">Hunter</label>
+<div class="perks"><input type="checkbox" class="f" id="fEasy2-4"><label for="fEasy2-4" class="perk">🎯 50:50</label><input type="checkbox" class="t" id="tEasy2-4"><label for="tEasy2-4" class="perk">💡 Hint</label></div><p class="hint">Very sus</p></fieldset>
+<fieldset class="q"><legend>Quest 5</legend><p>Which princess does Mario often rescue?</p>
+<input type="radio" name="Easy2-5" id="Easy2-5-0" class="a ok"><label for="Easy2-5-0" class="opt">Peach</label>
+<input type="radio" name="Easy2-5" id="Easy2-5-1" class="a "><label for="Easy2-5-1" class="opt">Fiona</label>
+<input type="radio" name="Easy2-5" id="Easy2-5-2" class="a x"><label for="Easy2-5-2" class="opt">Jasmine</label>
+<input type="radio" name="Easy2-5" id="Easy2-5-3" class="a x"><label for="Easy2-5-3" class="opt">Elsa</label>
+<div class="perks"><input type="checkbox" class="f" id="fEasy2-5"><label for="fEasy2-5" class="perk">🎯 50:50</label><input type="checkbox" class="t" id="tEasy2-5"><label for="tEasy2-5" class="perk">💡 Hint</label></div><p class="hint">Also a fruit</p></fieldset>
+<div class="result"><h3>Player profile</h3><p class="who"><span class="p0">🥷 Ninja</span><span class="p1">🧙 Wizard</span><span class="p2">🤖 Robot</span><span class="p3">👾 Alien</span></p><p class="score">Score: </p><p class="rank">Rank: </p><ul>
+<li class="first"><b>🩸 First Blood</b> Get quest 1 right</li>
+<li class="boss"><b>👹 Boss Slayer</b> Get quest 5 right</li>
+<li class="pure"><b>🧠 Pure Skill</b> Use no perks</li>
+<li class="champ"><b>👑 Pixel Champion</b> Score 5/5</li>
+<li class="champ"><b>🌱 Easy Breezy</b> Score 5/5 on Easy</li>
+<li class="untouch"><b>⚡ Untouchable</b> 5/5 with no perks</li>
+<li class="sharp"><b>🎯 Sharpshooter</b> Right answer after 50:50</li>
+<li class="never"><b>💪 Never Give Up</b> Finish with 0/5</li>
+</ul></div><p class="todo">Answer all 5 quests to see your profile.</p><button type="reset" class="btn">Play again</button></section>
+<section class="quiz" id="qEasy3"><h2 class="Easy">Easy, set 3</h2>
+<fieldset class="q"><legend>Quest 1</legend><p>Who is Mario's main villain?</p>
+<input type="radio" name="Easy3-1" id="Easy3-1-0" class="a ok"><label for="Easy3-1-0" class="opt">Bowser</label>
+<input type="radio" name="Easy3-1" id="Easy3-1-1" class="a x"><label for="Easy3-1-1" class="opt">Eggman</label>
+<input type="radio" name="Easy3-1" id="Easy3-1-2" class="a "><label for="Easy3-1-2" class="opt">Ganon</label>
+<input type="radio" name="Easy3-1" id="Easy3-1-3" class="a x"><label for="Easy3-1-3" class="opt">Sephiroth</label>
+<div class="perks"><input type="checkbox" class="f" id="fEasy3-1"><label for="fEasy3-1" class="perk">🎯 50:50</label><input type="checkbox" class="t" id="tEasy3-1"><label for="tEasy3-1" class="perk">💡 Hint</label></div><p class="hint">A spiky turtle king</p></fieldset>
+<fieldset class="q"><legend>Quest 2</legend><p>Who are the enemies in Angry Birds?</p>
+<input type="radio" name="Easy3-2" id="Easy3-2-0" class="a "><label for="Easy3-2-0" class="opt">Dogs</label>
+<input type="radio" name="Easy3-2" id="Easy3-2-1" class="a x"><label for="Easy3-2-1" class="opt">Frogs</label>
+<input type="radio" name="Easy3-2" id="Easy3-2-2" class="a ok"><label for="Easy3-2-2" class="opt">Pigs</label>
+<input type="radio" name="Easy3-2" id="Easy3-2-3" class="a x"><label for="Easy3-2-3" class="opt">Cats</label>
+<div class="perks"><input type="checkbox" class="f" id="fEasy3-2"><label for="fEasy3-2" class="perk">🎯 50:50</label><input type="checkbox" class="t" id="tEasy3-2"><label for="tEasy3-2" class="perk">💡 Hint</label></div><p class="hint">They oink</p></fieldset>
+<fieldset class="q"><legend>Quest 3</legend><p>Who is the main runner in Subway Surfers?</p>
+<input type="radio" name="Easy3-3" id="Easy3-3-0" class="a ok"><label for="Easy3-3-0" class="opt">Jake</label>
+<input type="radio" name="Easy3-3" id="Easy3-3-1" class="a "><label for="Easy3-3-1" class="opt">Steve</label>
+<input type="radio" name="Easy3-3" id="Easy3-3-2" class="a x"><label for="Easy3-3-2" class="opt">Kirby</label>
+<input type="radio" name="Easy3-3" id="Easy3-3-3" class="a x"><label for="Easy3-3-3" class="opt">Link</label>
+<div class="perks"><input type="checkbox" class="f" id="fEasy3-3"><label for="fEasy3-3" class="perk">🎯 50:50</label><input type="checkbox" class="t" id="tEasy3-3"><label for="tEasy3-3" class="perk">💡 Hint</label></div><p class="hint">Starts with J</p></fieldset>
+<fieldset class="q"><legend>Quest 4</legend><p>Minecraft's original male character?</p>
+<input type="radio" name="Easy3-4" id="Easy3-4-0" class="a "><label for="Easy3-4-0" class="opt">Tom</label>
+<input type="radio" name="Easy3-4" id="Easy3-4-1" class="a x"><label for="Easy3-4-1" class="opt">Max</label>
+<input type="radio" name="Easy3-4" id="Easy3-4-2" class="a x"><label for="Easy3-4-2" class="opt">Jack</label>
+<input type="radio" name="Easy3-4" id="Easy3-4-3" class="a ok"><label for="Easy3-4-3" class="opt">Steve</label>
+<div class="perks"><input type="checkbox" class="f" id="fEasy3-4"><label for="fEasy3-4" class="perk">🎯 50:50</label><input type="checkbox" class="t" id="tEasy3-4"><label for="tEasy3-4" class="perk">💡 Hint</label></div><p class="hint">Starts with S</p></fieldset>
+<fieldset class="q"><legend>Quest 5</legend><p>Which game has falling blocks?</p>
+<input type="radio" name="Easy3-5" id="Easy3-5-0" class="a ok"><label for="Easy3-5-0" class="opt">Tetris</label>
+<input type="radio" name="Easy3-5" id="Easy3-5-1" class="a x"><label for="Easy3-5-1" class="opt">FIFA</label>
+<input type="radio" name="Easy3-5" id="Easy3-5-2" class="a "><label for="Easy3-5-2" class="opt">Doom</label>
+<input type="radio" name="Easy3-5" id="Easy3-5-3" class="a x"><label for="Easy3-5-3" class="opt">Pong</label>
+<div class="perks"><input type="checkbox" class="f" id="fEasy3-5"><label for="fEasy3-5" class="perk">🎯 50:50</label><input type="checkbox" class="t" id="tEasy3-5"><label for="tEasy3-5" class="perk">💡 Hint</label></div><p class="hint">Clear full lines</p></fieldset>
+<div class="result"><h3>Player profile</h3><p class="who"><span class="p0">🥷 Ninja</span><span class="p1">🧙 Wizard</span><span class="p2">🤖 Robot</span><span class="p3">👾 Alien</span></p><p class="score">Score: </p><p class="rank">Rank: </p><ul>
+<li class="first"><b>🩸 First Blood</b> Get quest 1 right</li>
+<li class="boss"><b>👹 Boss Slayer</b> Get quest 5 right</li>
+<li class="pure"><b>🧠 Pure Skill</b> Use no perks</li>
+<li class="champ"><b>👑 Pixel Champion</b> Score 5/5</li>
+<li class="champ"><b>🌱 Easy Breezy</b> Score 5/5 on Easy</li>
+<li class="untouch"><b>⚡ Untouchable</b> 5/5 with no perks</li>
+<li class="sharp"><b>🎯 Sharpshooter</b> Right answer after 50:50</li>
+<li class="never"><b>💪 Never Give Up</b> Finish with 0/5</li>
+</ul></div><p class="todo">Answer all 5 quests to see your profile.</p><button type="reset" class="btn">Play again</button></section>
+<section class="quiz" id="qMedium1"><h2 class="Medium">Medium, set 1</h2>
+<fieldset class="q"><legend>Quest 1</legend><p>Which company created Sonic?</p>
+<input type="radio" name="Medium1-1" id="Medium1-1-0" class="a ok"><label for="Medium1-1-0" class="opt">Sega</label>
+<input type="radio" name="Medium1-1" id="Medium1-1-1" class="a x"><label for="Medium1-1-1" class="opt">Konami</label>
+<input type="radio" name="Medium1-1" id="Medium1-1-2" class="a x"><label for="Medium1-1-2" class="opt">Capcom</label>
+<input type="radio" name="Medium1-1" id="Medium1-1-3" class="a "><label for="Medium1-1-3" class="opt">Atari</label>
+<div class="perks"><input type="checkbox" class="f" id="fMedium1-1"><label for="fMedium1-1" class="perk">🎯 50:50</label><input type="checkbox" class="t" id="tMedium1-1"><label for="tMedium1-1" class="perk">💡 Hint</label></div><p class="hint">Four letters, starts with S</p></fieldset>
+<fieldset class="q"><legend>Quest 2</legend><p>Who is the hero of The Legend of Zelda?</p>
+<input type="radio" name="Medium1-2" id="Medium1-2-0" class="a "><label for="Medium1-2-0" class="opt">Zelda</label>
+<input type="radio" name="Medium1-2" id="Medium1-2-1" class="a x"><label for="Medium1-2-1" class="opt">Ganon</label>
+<input type="radio" name="Medium1-2" id="Medium1-2-2" class="a ok"><label for="Medium1-2-2" class="opt">Link</label>
+<input type="radio" name="Medium1-2" id="Medium1-2-3" class="a x"><label for="Medium1-2-3" class="opt">Epona</label>
+<div class="perks"><input type="checkbox" class="f" id="fMedium1-2"><label for="fMedium1-2" class="perk">🎯 50:50</label><input type="checkbox" class="t" id="tMedium1-2"><label for="tMedium1-2" class="perk">💡 Hint</label></div><p class="hint">Not the name in the title</p></fieldset>
+<fieldset class="q"><legend>Quest 3</legend><p>Who developed Fortnite?</p>
+<input type="radio" name="Medium1-3" id="Medium1-3-0" class="a x"><label for="Medium1-3-0" class="opt">Ubisoft</label>
+<input type="radio" name="Medium1-3" id="Medium1-3-1" class="a "><label for="Medium1-3-1" class="opt">Valve</label>
+<input type="radio" name="Medium1-3" id="Medium1-3-2" class="a x"><label for="Medium1-3-2" class="opt">EA</label>
+<input type="radio" name="Medium1-3" id="Medium1-3-3" class="a ok"><label for="Medium1-3-3" class="opt">Epic Games</label>
+<div class="perks"><input type="checkbox" class="f" id="fMedium1-3"><label for="fMedium1-3" class="perk">🎯 50:50</label><input type="checkbox" class="t" id="tMedium1-3"><label for="tMedium1-3" class="perk">💡 Hint</label></div><p class="hint">Their name means grand</p></fieldset>
+<fieldset class="q"><legend>Quest 4</legend><p>Who developed GTA V?</p>
+<input type="radio" name="Medium1-4" id="Medium1-4-0" class="a ok"><label for="Medium1-4-0" class="opt">Rockstar</label>
+<input type="radio" name="Medium1-4" id="Medium1-4-1" class="a "><label for="Medium1-4-1" class="opt">Bethesda</label>
+<input type="radio" name="Medium1-4" id="Medium1-4-2" class="a x"><label for="Medium1-4-2" class="opt">Blizzard</label>
+<input type="radio" name="Medium1-4" id="Medium1-4-3" class="a x"><label for="Medium1-4-3" class="opt">Capcom</label>
+<div class="perks"><input type="checkbox" class="f" id="fMedium1-4"><label for="fMedium1-4" class="perk">🎯 50:50</label><input type="checkbox" class="t" id="tMedium1-4"><label for="tMedium1-4" class="perk">💡 Hint</label></div><p class="hint">A music celebrity</p></fieldset>
+<fieldset class="q"><legend>Quest 5</legend><p>What is Ash's home town?</p>
+<input type="radio" name="Medium1-5" id="Medium1-5-0" class="a x"><label for="Medium1-5-0" class="opt">Pewter City</label>
+<input type="radio" name="Medium1-5" id="Medium1-5-1" class="a x"><label for="Medium1-5-1" class="opt">Cerulean City</label>
+<input type="radio" name="Medium1-5" id="Medium1-5-2" class="a "><label for="Medium1-5-2" class="opt">Viridian City</label>
+<input type="radio" name="Medium1-5" id="Medium1-5-3" class="a ok"><label for="Medium1-5-3" class="opt">Pallet Town</label>
+<div class="perks"><input type="checkbox" class="f" id="fMedium1-5"><label for="fMedium1-5" class="perk">🎯 50:50</label><input type="checkbox" class="t" id="tMedium1-5"><label for="tMedium1-5" class="perk">💡 Hint</label></div><p class="hint">Think of a painter</p></fieldset>
+<div class="result"><h3>Player profile</h3><p class="who"><span class="p0">🥷 Ninja</span><span class="p1">🧙 Wizard</span><span class="p2">🤖 Robot</span><span class="p3">👾 Alien</span></p><p class="score">Score: </p><p class="rank">Rank: </p><ul>
+<li class="first"><b>🩸 First Blood</b> Get quest 1 right</li>
+<li class="boss"><b>👹 Boss Slayer</b> Get quest 5 right</li>
+<li class="pure"><b>🧠 Pure Skill</b> Use no perks</li>
+<li class="champ"><b>👑 Pixel Champion</b> Score 5/5</li>
+<li class="champ"><b>🛡️ Rising Hero</b> Score 5/5 on Medium</li>
+<li class="untouch"><b>⚡ Untouchable</b> 5/5 with no perks</li>
+<li class="sharp"><b>🎯 Sharpshooter</b> Right answer after 50:50</li>
+<li class="never"><b>💪 Never Give Up</b> Finish with 0/5</li>
+</ul></div><p class="todo">Answer all 5 quests to see your profile.</p><button type="reset" class="btn">Play again</button></section>
+<section class="quiz" id="qMedium2"><h2 class="Medium">Medium, set 2</h2>
+<fieldset class="q"><legend>Quest 1</legend><p>What is Minecraft's final boss?</p>
+<input type="radio" name="Medium2-1" id="Medium2-1-0" class="a x"><label for="Medium2-1-0" class="opt">Wither</label>
+<input type="radio" name="Medium2-1" id="Medium2-1-1" class="a "><label for="Medium2-1-1" class="opt">Warden</label>
+<input type="radio" name="Medium2-1" id="Medium2-1-2" class="a ok"><label for="Medium2-1-2" class="opt">Ender Dragon</label>
+<input type="radio" name="Medium2-1" id="Medium2-1-3" class="a x"><label for="Medium2-1-3" class="opt">Ghast</label>
+<div class="perks"><input type="checkbox" class="f" id="fMedium2-1"><label for="fMedium2-1" class="perk">🎯 50:50</label><input type="checkbox" class="t" id="tMedium2-1"><label for="tMedium2-1" class="perk">💡 Hint</label></div><p class="hint">It flies in The End</p></fieldset>
+<fieldset class="q"><legend>Quest 2</legend><p>Who is the hero of God of War?</p>
+<input type="radio" name="Medium2-2" id="Medium2-2-0" class="a ok"><label for="Medium2-2-0" class="opt">Kratos</label>
+<input type="radio" name="Medium2-2" id="Medium2-2-1" class="a x"><label for="Medium2-2-1" class="opt">Ezio</label>
+<input type="radio" name="Medium2-2" id="Medium2-2-2" class="a "><label for="Medium2-2-2" class="opt">Geralt</label>
+<input type="radio" name="Medium2-2" id="Medium2-2-3" class="a x"><label for="Medium2-2-3" class="opt">Dante</label>
+<div class="perks"><input type="checkbox" class="f" id="fMedium2-2"><label for="fMedium2-2" class="perk">🎯 50:50</label><input type="checkbox" class="t" id="tMedium2-2"><label for="tMedium2-2" class="perk">💡 Hint</label></div><p class="hint">The Ghost of Sparta</p></fieldset>
+<fieldset class="q"><legend>Quest 3</legend><p>Who is Sonic's two-tailed friend?</p>
+<input type="radio" name="Medium2-3" id="Medium2-3-0" class="a ok"><label for="Medium2-3-0" class="opt">Tails</label>
+<input type="radio" name="Medium2-3" id="Medium2-3-1" class="a x"><label for="Medium2-3-1" class="opt">Shadow</label>
+<input type="radio" name="Medium2-3" id="Medium2-3-2" class="a "><label for="Medium2-3-2" class="opt">Amy</label>
+<input type="radio" name="Medium2-3" id="Medium2-3-3" class="a x"><label for="Medium2-3-3" class="opt">Knuckles</label>
+<div class="perks"><input type="checkbox" class="f" id="fMedium2-3"><label for="fMedium2-3" class="perk">🎯 50:50</label><input type="checkbox" class="t" id="tMedium2-3"><label for="tMedium2-3" class="perk">💡 Hint</label></div><p class="hint">Read the question again</p></fieldset>
+<fieldset class="q"><legend>Quest 4</legend><p>Who developed Valorant?</p>
+<input type="radio" name="Medium2-4" id="Medium2-4-0" class="a ok"><label for="Medium2-4-0" class="opt">Riot Games</label>
+<input type="radio" name="Medium2-4" id="Medium2-4-1" class="a x"><label for="Medium2-4-1" class="opt">Epic Games</label>
+<input type="radio" name="Medium2-4" id="Medium2-4-2" class="a x"><label for="Medium2-4-2" class="opt">Sega</label>
+<input type="radio" name="Medium2-4" id="Medium2-4-3" class="a "><label for="Medium2-4-3" class="opt">Valve</label>
+<div class="perks"><input type="checkbox" class="f" id="fMedium2-4"><label for="fMedium2-4" class="perk">🎯 50:50</label><input type="checkbox" class="t" id="tMedium2-4"><label for="tMedium2-4" class="perk">💡 Hint</label></div><p class="hint">Makers of League of Legends</p></fieldset>
+<fieldset class="q"><legend>Quest 5</legend><p>Who is the main hero of The Witcher games?</p>
+<input type="radio" name="Medium2-5" id="Medium2-5-0" class="a ok"><label for="Medium2-5-0" class="opt">Geralt</label>
+<input type="radio" name="Medium2-5" id="Medium2-5-1" class="a "><label for="Medium2-5-1" class="opt">Arthur</label>
+<input type="radio" name="Medium2-5" id="Medium2-5-2" class="a x"><label for="Medium2-5-2" class="opt">Nathan</label>
+<input type="radio" name="Medium2-5" id="Medium2-5-3" class="a x"><label for="Medium2-5-3" class="opt">Joel</label>
+<div class="perks"><input type="checkbox" class="f" id="fMedium2-5"><label for="fMedium2-5" class="perk">🎯 50:50</label><input type="checkbox" class="t" id="tMedium2-5"><label for="tMedium2-5" class="perk">💡 Hint</label></div><p class="hint">Of Rivia</p></fieldset>
+<div class="result"><h3>Player profile</h3><p class="who"><span class="p0">🥷 Ninja</span><span class="p1">🧙 Wizard</span><span class="p2">🤖 Robot</span><span class="p3">👾 Alien</span></p><p class="score">Score: </p><p class="rank">Rank: </p><ul>
+<li class="first"><b>🩸 First Blood</b> Get quest 1 right</li>
+<li class="boss"><b>👹 Boss Slayer</b> Get quest 5 right</li>
+<li class="pure"><b>🧠 Pure Skill</b> Use no perks</li>
+<li class="champ"><b>👑 Pixel Champion</b> Score 5/5</li>
+<li class="champ"><b>🛡️ Rising Hero</b> Score 5/5 on Medium</li>
+<li class="untouch"><b>⚡ Untouchable</b> 5/5 with no perks</li>
+<li class="sharp"><b>🎯 Sharpshooter</b> Right answer after 50:50</li>
+<li class="never"><b>💪 Never Give Up</b> Finish with 0/5</li>
+</ul></div><p class="todo">Answer all 5 quests to see your profile.</p><button type="reset" class="btn">Play again</button></section>
+<section class="quiz" id="qMedium3"><h2 class="Medium">Medium, set 3</h2>
+<fieldset class="q"><legend>Quest 1</legend><p>Which company makes Resident Evil?</p>
+<input type="radio" name="Medium3-1" id="Medium3-1-0" class="a x"><label for="Medium3-1-0" class="opt">Konami</label>
+<input type="radio" name="Medium3-1" id="Medium3-1-1" class="a "><label for="Medium3-1-1" class="opt">Sega</label>
+<input type="radio" name="Medium3-1" id="Medium3-1-2" class="a x"><label for="Medium3-1-2" class="opt">Namco</label>
+<input type="radio" name="Medium3-1" id="Medium3-1-3" class="a ok"><label for="Medium3-1-3" class="opt">Capcom</label>
+<div class="perks"><input type="checkbox" class="f" id="fMedium3-1"><label for="fMedium3-1" class="perk">🎯 50:50</label><input type="checkbox" class="t" id="tMedium3-1"><label for="tMedium3-1" class="perk">💡 Hint</label></div><p class="hint">Also made Street Fighter</p></fieldset>
+<fieldset class="q"><legend>Quest 2</legend><p>Main hero of Red Dead Redemption 2?</p>
+<input type="radio" name="Medium3-2" id="Medium3-2-0" class="a "><label for="Medium3-2-0" class="opt">Joel</label>
+<input type="radio" name="Medium3-2" id="Medium3-2-1" class="a x"><label for="Medium3-2-1" class="opt">Trevor</label>
+<input type="radio" name="Medium3-2" id="Medium3-2-2" class="a x"><label for="Medium3-2-2" class="opt">John Wick</label>
+<input type="radio" name="Medium3-2" id="Medium3-2-3" class="a ok"><label for="Medium3-2-3" class="opt">Arthur Morgan</label>
+<div class="perks"><input type="checkbox" class="f" id="fMedium3-2"><label for="fMedium3-2" class="perk">🎯 50:50</label><input type="checkbox" class="t" id="tMedium3-2"><label for="tMedium3-2" class="perk">💡 Hint</label></div><p class="hint">A king shares his first name</p></fieldset>
+<fieldset class="q"><legend>Quest 3</legend><p>Who is the hero of Metroid?</p>
+<input type="radio" name="Medium3-3" id="Medium3-3-0" class="a x"><label for="Medium3-3-0" class="opt">Jill</label>
+<input type="radio" name="Medium3-3" id="Medium3-3-1" class="a "><label for="Medium3-3-1" class="opt">Lara Croft</label>
+<input type="radio" name="Medium3-3" id="Medium3-3-2" class="a x"><label for="Medium3-3-2" class="opt">Aloy</label>
+<input type="radio" name="Medium3-3" id="Medium3-3-3" class="a ok"><label for="Medium3-3-3" class="opt">Samus Aran</label>
+<div class="perks"><input type="checkbox" class="f" id="fMedium3-3"><label for="fMedium3-3" class="perk">🎯 50:50</label><input type="checkbox" class="t" id="tMedium3-3"><label for="tMedium3-3" class="perk">💡 Hint</label></div><p class="hint">A bounty hunter in armour</p></fieldset>
+<fieldset class="q"><legend>Quest 4</legend><p>Who is the hero of Tomb Raider?</p>
+<input type="radio" name="Medium3-4" id="Medium3-4-0" class="a "><label for="Medium3-4-0" class="opt">Samus Aran</label>
+<input type="radio" name="Medium3-4" id="Medium3-4-1" class="a x"><label for="Medium3-4-1" class="opt">Claire</label>
+<input type="radio" name="Medium3-4" id="Medium3-4-2" class="a ok"><label for="Medium3-4-2" class="opt">Lara Croft</label>
+<input type="radio" name="Medium3-4" id="Medium3-4-3" class="a x"><label for="Medium3-4-3" class="opt">Ellie</label>
+<div class="perks"><input type="checkbox" class="f" id="fMedium3-4"><label for="fMedium3-4" class="perk">🎯 50:50</label><input type="checkbox" class="t" id="tMedium3-4"><label for="tMedium3-4" class="perk">💡 Hint</label></div><p class="hint">An archaeologist</p></fieldset>
+<fieldset class="q"><legend>Quest 5</legend><p>Which company owns Steam?</p>
+<input type="radio" name="Medium3-5" id="Medium3-5-0" class="a ok"><label for="Medium3-5-0" class="opt">Valve</label>
+<input type="radio" name="Medium3-5" id="Medium3-5-1" class="a x"><label for="Medium3-5-1" class="opt">Ubisoft</label>
+<input type="radio" name="Medium3-5" id="Medium3-5-2" class="a "><label for="Medium3-5-2" class="opt">Epic Games</label>
+<input type="radio" name="Medium3-5" id="Medium3-5-3" class="a x"><label for="Medium3-5-3" class="opt">EA</label>
+<div class="perks"><input type="checkbox" class="f" id="fMedium3-5"><label for="fMedium3-5" class="perk">🎯 50:50</label><input type="checkbox" class="t" id="tMedium3-5"><label for="tMedium3-5" class="perk">💡 Hint</label></div><p class="hint">Made Half-Life</p></fieldset>
+<div class="result"><h3>Player profile</h3><p class="who"><span class="p0">🥷 Ninja</span><span class="p1">🧙 Wizard</span><span class="p2">🤖 Robot</span><span class="p3">👾 Alien</span></p><p class="score">Score: </p><p class="rank">Rank: </p><ul>
+<li class="first"><b>🩸 First Blood</b> Get quest 1 right</li>
+<li class="boss"><b>👹 Boss Slayer</b> Get quest 5 right</li>
+<li class="pure"><b>🧠 Pure Skill</b> Use no perks</li>
+<li class="champ"><b>👑 Pixel Champion</b> Score 5/5</li>
+<li class="champ"><b>🛡️ Rising Hero</b> Score 5/5 on Medium</li>
+<li class="untouch"><b>⚡ Untouchable</b> 5/5 with no perks</li>
+<li class="sharp"><b>🎯 Sharpshooter</b> Right answer after 50:50</li>
+<li class="never"><b>💪 Never Give Up</b> Finish with 0/5</li>
+</ul></div><p class="todo">Answer all 5 quests to see your profile.</p><button type="reset" class="btn">Play again</button></section>
+<section class="quiz" id="qHard1"><h2 class="Hard">Hard, set 1</h2>
+<fieldset class="q"><legend>Quest 1</legend><p>Who created Mario?</p>
+<input type="radio" name="Hard1-1" id="Hard1-1-0" class="a x"><label for="Hard1-1-0" class="opt">Hideo Kojima</label>
+<input type="radio" name="Hard1-1" id="Hard1-1-1" class="a x"><label for="Hard1-1-1" class="opt">Satoru Iwata</label>
+<input type="radio" name="Hard1-1" id="Hard1-1-2" class="a ok"><label for="Hard1-1-2" class="opt">Shigeru Miyamoto</label>
+<input type="radio" name="Hard1-1" id="Hard1-1-3" class="a "><label for="Hard1-1-3" class="opt">Masahiro Sakurai</label>
+<div class="perks"><input type="checkbox" class="f" id="fHard1-1"><label for="fHard1-1" class="perk">🎯 50:50</label><input type="checkbox" class="t" id="tHard1-1"><label for="tHard1-1" class="perk">💡 Hint</label></div><p class="hint">He also created Zelda</p></fieldset>
+<fieldset class="q"><legend>Quest 2</legend><p>Who created Tetris?</p>
+<input type="radio" name="Hard1-2" id="Hard1-2-0" class="a x"><label for="Hard1-2-0" class="opt">Markus Persson</label>
+<input type="radio" name="Hard1-2" id="Hard1-2-1" class="a "><label for="Hard1-2-1" class="opt">Toru Iwatani</label>
+<input type="radio" name="Hard1-2" id="Hard1-2-2" class="a ok"><label for="Hard1-2-2" class="opt">Alexey Pajitnov</label>
+<input type="radio" name="Hard1-2" id="Hard1-2-3" class="a x"><label for="Hard1-2-3" class="opt">Sid Meier</label>
+<div class="perks"><input type="checkbox" class="f" id="fHard1-2"><label for="fHard1-2" class="perk">🎯 50:50</label><input type="checkbox" class="t" id="tHard1-2"><label for="tHard1-2" class="perk">💡 Hint</label></div><p class="hint">A programmer in Moscow</p></fieldset>
+<fieldset class="q"><legend>Quest 3</legend><p>How many ghosts chase Pac-Man at the start?</p>
+<input type="radio" name="Hard1-3" id="Hard1-3-0" class="a x"><label for="Hard1-3-0" class="opt">3</label>
+<input type="radio" name="Hard1-3" id="Hard1-3-1" class="a x"><label for="Hard1-3-1" class="opt">5</label>
+<input type="radio" name="Hard1-3" id="Hard1-3-2" class="a "><label for="Hard1-3-2" class="opt">6</label>
+<input type="radio" name="Hard1-3" id="Hard1-3-3" class="a ok"><label for="Hard1-3-3" class="opt">4</label>
+<div class="perks"><input type="checkbox" class="f" id="fHard1-3"><label for="fHard1-3" class="perk">🎯 50:50</label><input type="checkbox" class="t" id="tHard1-3"><label for="tHard1-3" class="perk">💡 Hint</label></div><p class="hint">An even number</p></fieldset>
+<fieldset class="q"><legend>Quest 4</legend><p>What is the red Pac-Man ghost called?</p>
+<input type="radio" name="Hard1-4" id="Hard1-4-0" class="a x"><label for="Hard1-4-0" class="opt">Pinky</label>
+<input type="radio" name="Hard1-4" id="Hard1-4-1" class="a ok"><label for="Hard1-4-1" class="opt">Blinky</label>
+<input type="radio" name="Hard1-4" id="Hard1-4-2" class="a x"><label for="Hard1-4-2" class="opt">Clyde</label>
+<input type="radio" name="Hard1-4" id="Hard1-4-3" class="a "><label for="Hard1-4-3" class="opt">Inky</label>
+<div class="perks"><input type="checkbox" class="f" id="fHard1-4"><label for="fHard1-4" class="perk">🎯 50:50</label><input type="checkbox" class="t" id="tHard1-4"><label for="tHard1-4" class="perk">💡 Hint</label></div><p class="hint">Starts with B</p></fieldset>
+<fieldset class="q"><legend>Quest 5</legend><p>Who created Metal Gear?</p>
+<input type="radio" name="Hard1-5" id="Hard1-5-0" class="a "><label for="Hard1-5-0" class="opt">Shinji Mikami</label>
+<input type="radio" name="Hard1-5" id="Hard1-5-1" class="a x"><label for="Hard1-5-1" class="opt">Shigeru Miyamoto</label>
+<input type="radio" name="Hard1-5" id="Hard1-5-2" class="a ok"><label for="Hard1-5-2" class="opt">Hideo Kojima</label>
+<input type="radio" name="Hard1-5" id="Hard1-5-3" class="a x"><label for="Hard1-5-3" class="opt">Yu Suzuki</label>
+<div class="perks"><input type="checkbox" class="f" id="fHard1-5"><label for="fHard1-5" class="perk">🎯 50:50</label><input type="checkbox" class="t" id="tHard1-5"><label for="tHard1-5" class="perk">💡 Hint</label></div><p class="hint">Later made Death Stranding</p></fieldset>
+<div class="result"><h3>Player profile</h3><p class="who"><span class="p0">🥷 Ninja</span><span class="p1">🧙 Wizard</span><span class="p2">🤖 Robot</span><span class="p3">👾 Alien</span></p><p class="score">Score: </p><p class="rank">Rank: </p><ul>
+<li class="first"><b>🩸 First Blood</b> Get quest 1 right</li>
+<li class="boss"><b>👹 Boss Slayer</b> Get quest 5 right</li>
+<li class="pure"><b>🧠 Pure Skill</b> Use no perks</li>
+<li class="champ"><b>👑 Pixel Champion</b> Score 5/5</li>
+<li class="champ"><b>🐉 Dragon Slayer</b> Score 5/5 on Hard</li>
+<li class="untouch"><b>⚡ Untouchable</b> 5/5 with no perks</li>
+<li class="sharp"><b>🎯 Sharpshooter</b> Right answer after 50:50</li>
+<li class="never"><b>💪 Never Give Up</b> Finish with 0/5</li>
+</ul></div><p class="todo">Answer all 5 quests to see your profile.</p><button type="reset" class="btn">Play again</button></section>
+<section class="quiz" id="qHard2"><h2 class="Hard">Hard, set 2</h2>
+<fieldset class="q"><legend>Quest 1</legend><p>Who created Minecraft?</p>
+<input type="radio" name="Hard2-1" id="Hard2-1-0" class="a "><label for="Hard2-1-0" class="opt">Gabe Newell</label>
+<input type="radio" name="Hard2-1" id="Hard2-1-1" class="a x"><label for="Hard2-1-1" class="opt">Tim Sweeney</label>
+<input type="radio" name="Hard2-1" id="Hard2-1-2" class="a ok"><label for="Hard2-1-2" class="opt">Markus Persson</label>
+<input type="radio" name="Hard2-1" id="Hard2-1-3" class="a x"><label for="Hard2-1-3" class="opt">John Carmack</label>
+<div class="perks"><input type="checkbox" class="f" id="fHard2-1"><label for="fHard2-1" class="perk">🎯 50:50</label><input type="checkbox" class="t" id="tHard2-1"><label for="tHard2-1" class="perk">💡 Hint</label></div><p class="hint">Known as Notch</p></fieldset>
+<fieldset class="q"><legend>Quest 2</legend><p>Who created Kirby?</p>
+<input type="radio" name="Hard2-2" id="Hard2-2-0" class="a ok"><label for="Hard2-2-0" class="opt">Masahiro Sakurai</label>
+<input type="radio" name="Hard2-2" id="Hard2-2-1" class="a x"><label for="Hard2-2-1" class="opt">Yuji Naka</label>
+<input type="radio" name="Hard2-2" id="Hard2-2-2" class="a "><label for="Hard2-2-2" class="opt">Shigeru Miyamoto</label>
+<input type="radio" name="Hard2-2" id="Hard2-2-3" class="a x"><label for="Hard2-2-3" class="opt">Eiji Aonuma</label>
+<div class="perks"><input type="checkbox" class="f" id="fHard2-2"><label for="fHard2-2" class="perk">🎯 50:50</label><input type="checkbox" class="t" id="tHard2-2"><label for="tHard2-2" class="perk">💡 Hint</label></div><p class="hint">Directs Smash Bros</p></fieldset>
+<fieldset class="q"><legend>Quest 3</legend><p>Who created Pokémon?</p>
+<input type="radio" name="Hard2-3" id="Hard2-3-0" class="a x"><label for="Hard2-3-0" class="opt">Hideo Kojima</label>
+<input type="radio" name="Hard2-3" id="Hard2-3-1" class="a x"><label for="Hard2-3-1" class="opt">Satoru Iwata</label>
+<input type="radio" name="Hard2-3" id="Hard2-3-2" class="a "><label for="Hard2-3-2" class="opt">Yuji Horii</label>
+<input type="radio" name="Hard2-3" id="Hard2-3-3" class="a ok"><label for="Hard2-3-3" class="opt">Satoshi Tajiri</label>
+<div class="perks"><input type="checkbox" class="f" id="fHard2-3"><label for="fHard2-3" class="perk">🎯 50:50</label><input type="checkbox" class="t" id="tHard2-3"><label for="tHard2-3" class="perk">💡 Hint</label></div><p class="hint">He loved collecting bugs</p></fieldset>
+<fieldset class="q"><legend>Quest 4</legend><p>When was the first Zelda released?</p>
+<input type="radio" name="Hard2-4" id="Hard2-4-0" class="a "><label for="Hard2-4-0" class="opt">1983</label>
+<input type="radio" name="Hard2-4" id="Hard2-4-1" class="a ok"><label for="Hard2-4-1" class="opt">1986</label>
+<input type="radio" name="Hard2-4" id="Hard2-4-2" class="a x"><label for="Hard2-4-2" class="opt">1990</label>
+<input type="radio" name="Hard2-4" id="Hard2-4-3" class="a x"><label for="Hard2-4-3" class="opt">1992</label>
+<div class="perks"><input type="checkbox" class="f" id="fHard2-4"><label for="fHard2-4" class="perk">🎯 50:50</label><input type="checkbox" class="t" id="tHard2-4"><label for="tHard2-4" class="perk">💡 Hint</label></div><p class="hint">Mid 1980s</p></fieldset>
+<fieldset class="q"><legend>Quest 5</legend><p>Who is the hero of Half-Life?</p>
+<input type="radio" name="Hard2-5" id="Hard2-5-0" class="a ok"><label for="Hard2-5-0" class="opt">Gordon Freeman</label>
+<input type="radio" name="Hard2-5" id="Hard2-5-1" class="a x"><label for="Hard2-5-1" class="opt">Marcus Fenix</label>
+<input type="radio" name="Hard2-5" id="Hard2-5-2" class="a "><label for="Hard2-5-2" class="opt">Master Chief</label>
+<input type="radio" name="Hard2-5" id="Hard2-5-3" class="a x"><label for="Hard2-5-3" class="opt">Doom Slayer</label>
+<div class="perks"><input type="checkbox" class="f" id="fHard2-5"><label for="fHard2-5" class="perk">🎯 50:50</label><input type="checkbox" class="t" id="tHard2-5"><label for="tHard2-5" class="perk">💡 Hint</label></div><p class="hint">A scientist with a crowbar</p></fieldset>
+<div class="result"><h3>Player profile</h3><p class="who"><span class="p0">🥷 Ninja</span><span class="p1">🧙 Wizard</span><span class="p2">🤖 Robot</span><span class="p3">👾 Alien</span></p><p class="score">Score: </p><p class="rank">Rank: </p><ul>
+<li class="first"><b>🩸 First Blood</b> Get quest 1 right</li>
+<li class="boss"><b>👹 Boss Slayer</b> Get quest 5 right</li>
+<li class="pure"><b>🧠 Pure Skill</b> Use no perks</li>
+<li class="champ"><b>👑 Pixel Champion</b> Score 5/5</li>
+<li class="champ"><b>🐉 Dragon Slayer</b> Score 5/5 on Hard</li>
+<li class="untouch"><b>⚡ Untouchable</b> 5/5 with no perks</li>
+<li class="sharp"><b>🎯 Sharpshooter</b> Right answer after 50:50</li>
+<li class="never"><b>💪 Never Give Up</b> Finish with 0/5</li>
+</ul></div><p class="todo">Answer all 5 quests to see your profile.</p><button type="reset" class="btn">Play again</button></section>
+<section class="quiz" id="qHard3"><h2 class="Hard">Hard, set 3</h2>
+<fieldset class="q"><legend>Quest 1</legend><p>Who created Space Invaders?</p>
+<input type="radio" name="Hard3-1" id="Hard3-1-0" class="a x"><label for="Hard3-1-0" class="opt">Toru Iwatani</label>
+<input type="radio" name="Hard3-1" id="Hard3-1-1" class="a ok"><label for="Hard3-1-1" class="opt">Tomohiro Nishikado</label>
+<input type="radio" name="Hard3-1" id="Hard3-1-2" class="a x"><label for="Hard3-1-2" class="opt">Yuji Naka</label>
+<input type="radio" name="Hard3-1" id="Hard3-1-3" class="a "><label for="Hard3-1-3" class="opt">Gunpei Yokoi</label>
+<div class="perks"><input type="checkbox" class="f" id="fHard3-1"><label for="fHard3-1" class="perk">🎯 50:50</label><input type="checkbox" class="t" id="tHard3-1"><label for="tHard3-1" class="perk">💡 Hint</label></div><p class="hint">He worked at Taito</p></fieldset>
+<fieldset class="q"><legend>Quest 2</legend><p>Who created Civilization?</p>
+<input type="radio" name="Hard3-2" id="Hard3-2-0" class="a x"><label for="Hard3-2-0" class="opt">John Romero</label>
+<input type="radio" name="Hard3-2" id="Hard3-2-1" class="a "><label for="Hard3-2-1" class="opt">Will Wright</label>
+<input type="radio" name="Hard3-2" id="Hard3-2-2" class="a ok"><label for="Hard3-2-2" class="opt">Sid Meier</label>
+<input type="radio" name="Hard3-2" id="Hard3-2-3" class="a x"><label for="Hard3-2-3" class="opt">Peter Molyneux</label>
+<div class="perks"><input type="checkbox" class="f" id="fHard3-2"><label for="fHard3-2" class="perk">🎯 50:50</label><input type="checkbox" class="t" id="tHard3-2"><label for="tHard3-2" class="perk">💡 Hint</label></div><p class="hint">His name is often in the title</p></fieldset>
+<fieldset class="q"><legend>Quest 3</legend><p>Who created The Sims?</p>
+<input type="radio" name="Hard3-3" id="Hard3-3-0" class="a "><label for="Hard3-3-0" class="opt">Warren Spector</label>
+<input type="radio" name="Hard3-3" id="Hard3-3-1" class="a ok"><label for="Hard3-3-1" class="opt">Will Wright</label>
+<input type="radio" name="Hard3-3" id="Hard3-3-2" class="a x"><label for="Hard3-3-2" class="opt">Gabe Newell</label>
+<input type="radio" name="Hard3-3" id="Hard3-3-3" class="a x"><label for="Hard3-3-3" class="opt">Sid Meier</label>
+<div class="perks"><input type="checkbox" class="f" id="fHard3-3"><label for="fHard3-3" class="perk">🎯 50:50</label><input type="checkbox" class="t" id="tHard3-3"><label for="tHard3-3" class="perk">💡 Hint</label></div><p class="hint">Also made SimCity</p></fieldset>
+<fieldset class="q"><legend>Quest 4</legend><p>Who co-founded Atari?</p>
+<input type="radio" name="Hard3-4" id="Hard3-4-0" class="a x"><label for="Hard3-4-0" class="opt">Steve Jobs</label>
+<input type="radio" name="Hard3-4" id="Hard3-4-1" class="a "><label for="Hard3-4-1" class="opt">Ken Kutaragi</label>
+<input type="radio" name="Hard3-4" id="Hard3-4-2" class="a ok"><label for="Hard3-4-2" class="opt">Nolan Bushnell</label>
+<input type="radio" name="Hard3-4" id="Hard3-4-3" class="a x"><label for="Hard3-4-3" class="opt">Bill Gates</label>
+<div class="perks"><input type="checkbox" class="f" id="fHard3-4"><label for="fHard3-4" class="perk">🎯 50:50</label><input type="checkbox" class="t" id="tHard3-4"><label for="tHard3-4" class="perk">💡 Hint</label></div><p class="hint">Also started Chuck E. Cheese</p></fieldset>
+<fieldset class="q"><legend>Quest 5</legend><p>Who originally developed Halo?</p>
+<input type="radio" name="Hard3-5" id="Hard3-5-0" class="a "><label for="Hard3-5-0" class="opt">Valve</label>
+<input type="radio" name="Hard3-5" id="Hard3-5-1" class="a x"><label for="Hard3-5-1" class="opt">Epic Games</label>
+<input type="radio" name="Hard3-5" id="Hard3-5-2" class="a x"><label for="Hard3-5-2" class="opt">343 Industries</label>
+<input type="radio" name="Hard3-5" id="Hard3-5-3" class="a ok"><label for="Hard3-5-3" class="opt">Bungie</label>
+<div class="perks"><input type="checkbox" class="f" id="fHard3-5"><label for="fHard3-5" class="perk">🎯 50:50</label><input type="checkbox" class="t" id="tHard3-5"><label for="tHard3-5" class="perk">💡 Hint</label></div><p class="hint">Later made Destiny</p></fieldset>
+<div class="result"><h3>Player profile</h3><p class="who"><span class="p0">🥷 Ninja</span><span class="p1">🧙 Wizard</span><span class="p2">🤖 Robot</span><span class="p3">👾 Alien</span></p><p class="score">Score: </p><p class="rank">Rank: </p><ul>
+<li class="first"><b>🩸 First Blood</b> Get quest 1 right</li>
+<li class="boss"><b>👹 Boss Slayer</b> Get quest 5 right</li>
+<li class="pure"><b>🧠 Pure Skill</b> Use no perks</li>
+<li class="champ"><b>👑 Pixel Champion</b> Score 5/5</li>
+<li class="champ"><b>🐉 Dragon Slayer</b> Score 5/5 on Hard</li>
+<li class="untouch"><b>⚡ Untouchable</b> 5/5 with no perks</li>
+<li class="sharp"><b>🎯 Sharpshooter</b> Right answer after 50:50</li>
+<li class="never"><b>💪 Never Give Up</b> Finish with 0/5</li>
+</ul></div><p class="todo">Answer all 5 quests to see your profile.</p><button type="reset" class="btn">Play again</button></section>
+<section class="quiz" id="qNightmare1"><h2 class="Nightmare">Nightmare, set 1</h2>
+<fieldset class="q"><legend>Quest 1</legend><p>What was Mario first called?</p>
+<input type="radio" name="Nightmare1-1" id="Nightmare1-1-0" class="a ok"><label for="Nightmare1-1-0" class="opt">Jumpman</label>
+<input type="radio" name="Nightmare1-1" id="Nightmare1-1-1" class="a "><label for="Nightmare1-1-1" class="opt">Jumper</label>
+<input type="radio" name="Nightmare1-1" id="Nightmare1-1-2" class="a x"><label for="Nightmare1-1-2" class="opt">Plumber Joe</label>
+<input type="radio" name="Nightmare1-1" id="Nightmare1-1-3" class="a x"><label for="Nightmare1-1-3" class="opt">Mr. M</label>
+<div class="perks"><input type="checkbox" class="f" id="fNightmare1-1"><label for="fNightmare1-1" class="perk">🎯 50:50</label><input type="checkbox" class="t" id="tNightmare1-1"><label for="tNightmare1-1" class="perk">💡 Hint</label></div><p class="hint">Named after what he does</p></fieldset>
+<fieldset class="q"><legend>Quest 2</legend><p>When was Nintendo founded?</p>
+<input type="radio" name="Nightmare1-2" id="Nightmare1-2-0" class="a "><label for="Nightmare1-2-0" class="opt">1975</label>
+<input type="radio" name="Nightmare1-2" id="Nightmare1-2-1" class="a x"><label for="Nightmare1-2-1" class="opt">1966</label>
+<input type="radio" name="Nightmare1-2" id="Nightmare1-2-2" class="a ok"><label for="Nightmare1-2-2" class="opt">1889</label>
+<input type="radio" name="Nightmare1-2" id="Nightmare1-2-3" class="a x"><label for="Nightmare1-2-3" class="opt">1933</label>
+<div class="perks"><input type="checkbox" class="f" id="fNightmare1-2"><label for="fNightmare1-2" class="perk">🎯 50:50</label><input type="checkbox" class="t" id="tNightmare1-2"><label for="tNightmare1-2" class="perk">💡 Hint</label></div><p class="hint">Before 1900</p></fieldset>
+<fieldset class="q"><legend>Quest 3</legend><p>Who created Pac-Man?</p>
+<input type="radio" name="Nightmare1-3" id="Nightmare1-3-0" class="a "><label for="Nightmare1-3-0" class="opt">Tomohiro Nishikado</label>
+<input type="radio" name="Nightmare1-3" id="Nightmare1-3-1" class="a x"><label for="Nightmare1-3-1" class="opt">Yuji Naka</label>
+<input type="radio" name="Nightmare1-3" id="Nightmare1-3-2" class="a ok"><label for="Nightmare1-3-2" class="opt">Toru Iwatani</label>
+<input type="radio" name="Nightmare1-3" id="Nightmare1-3-3" class="a x"><label for="Nightmare1-3-3" class="opt">Shigeru Miyamoto</label>
+<div class="perks"><input type="checkbox" class="f" id="fNightmare1-3"><label for="fNightmare1-3" class="perk">🎯 50:50</label><input type="checkbox" class="t" id="tNightmare1-3"><label for="tNightmare1-3" class="perk">💡 Hint</label></div><p class="hint">He worked at Namco</p></fieldset>
+<fieldset class="q"><legend>Quest 4</legend><p>Pac-Man's original Japanese name?</p>
+<input type="radio" name="Nightmare1-4" id="Nightmare1-4-0" class="a ok"><label for="Nightmare1-4-0" class="opt">Puck Man</label>
+<input type="radio" name="Nightmare1-4" id="Nightmare1-4-1" class="a x"><label for="Nightmare1-4-1" class="opt">Dot Man</label>
+<input type="radio" name="Nightmare1-4" id="Nightmare1-4-2" class="a "><label for="Nightmare1-4-2" class="opt">Pizza Man</label>
+<input type="radio" name="Nightmare1-4" id="Nightmare1-4-3" class="a x"><label for="Nightmare1-4-3" class="opt">Munch Man</label>
+<div class="perks"><input type="checkbox" class="f" id="fNightmare1-4"><label for="fNightmare1-4" class="perk">🎯 50:50</label><input type="checkbox" class="t" id="tNightmare1-4"><label for="tNightmare1-4" class="perk">💡 Hint</label></div><p class="hint">Think of ice hockey</p></fieldset>
+<fieldset class="q"><legend>Quest 5</legend><p>What was Minecraft first called?</p>
+<input type="radio" name="Nightmare1-5" id="Nightmare1-5-0" class="a "><label for="Nightmare1-5-0" class="opt">Mine Land</label>
+<input type="radio" name="Nightmare1-5" id="Nightmare1-5-1" class="a x"><label for="Nightmare1-5-1" class="opt">Dig Craft</label>
+<input type="radio" name="Nightmare1-5" id="Nightmare1-5-2" class="a x"><label for="Nightmare1-5-2" class="opt">Block World</label>
+<input type="radio" name="Nightmare1-5" id="Nightmare1-5-3" class="a ok"><label for="Nightmare1-5-3" class="opt">Cave Game</label>
+<div class="perks"><input type="checkbox" class="f" id="fNightmare1-5"><label for="fNightmare1-5" class="perk">🎯 50:50</label><input type="checkbox" class="t" id="tNightmare1-5"><label for="tNightmare1-5" class="perk">💡 Hint</label></div><p class="hint">Think underground</p></fieldset>
+<div class="result"><h3>Player profile</h3><p class="who"><span class="p0">🥷 Ninja</span><span class="p1">🧙 Wizard</span><span class="p2">🤖 Robot</span><span class="p3">👾 Alien</span></p><p class="score">Score: </p><p class="rank">Rank: </p><ul>
+<li class="first"><b>🩸 First Blood</b> Get quest 1 right</li>
+<li class="boss"><b>👹 Boss Slayer</b> Get quest 5 right</li>
+<li class="pure"><b>🧠 Pure Skill</b> Use no perks</li>
+<li class="champ"><b>👑 Pixel Champion</b> Score 5/5</li>
+<li class="champ"><b>😈 Nightmare King</b> Score 5/5 on Nightmare</li>
+<li class="untouch"><b>⚡ Untouchable</b> 5/5 with no perks</li>
+<li class="sharp"><b>🎯 Sharpshooter</b> Right answer after 50:50</li>
+<li class="never"><b>💪 Never Give Up</b> Finish with 0/5</li>
+<li class="champ"><b>💀 Nightmare Survivor</b> Beat Nightmare 5/5</li>
+</ul></div><p class="todo">Answer all 5 quests to see your profile.</p><button type="reset" class="btn">Play again</button></section>
+<section class="quiz" id="qNightmare2"><h2 class="Nightmare">Nightmare, set 2</h2>
+<fieldset class="q"><legend>Quest 1</legend><p>What was the first home video game console?</p>
+<input type="radio" name="Nightmare2-1" id="Nightmare2-1-0" class="a ok"><label for="Nightmare2-1-0" class="opt">Magnavox Odyssey</label>
+<input type="radio" name="Nightmare2-1" id="Nightmare2-1-1" class="a x"><label for="Nightmare2-1-1" class="opt">Atari 2600</label>
+<input type="radio" name="Nightmare2-1" id="Nightmare2-1-2" class="a x"><label for="Nightmare2-1-2" class="opt">NES</label>
+<input type="radio" name="Nightmare2-1" id="Nightmare2-1-3" class="a "><label for="Nightmare2-1-3" class="opt">ColecoVision</label>
+<div class="perks"><input type="checkbox" class="f" id="fNightmare2-1"><label for="fNightmare2-1" class="perk">🎯 50:50</label><input type="checkbox" class="t" id="tNightmare2-1"><label for="tNightmare2-1" class="perk">💡 Hint</label></div><p class="hint">Named after a long journey</p></fieldset>
+<fieldset class="q"><legend>Quest 2</legend><p>Who created Tennis for Two?</p>
+<input type="radio" name="Nightmare2-2" id="Nightmare2-2-0" class="a x"><label for="Nightmare2-2-0" class="opt">Nolan Bushnell</label>
+<input type="radio" name="Nightmare2-2" id="Nightmare2-2-1" class="a ok"><label for="Nightmare2-2-1" class="opt">William Higinbotham</label>
+<input type="radio" name="Nightmare2-2" id="Nightmare2-2-2" class="a x"><label for="Nightmare2-2-2" class="opt">Ralph Baer</label>
+<input type="radio" name="Nightmare2-2" id="Nightmare2-2-3" class="a "><label for="Nightmare2-2-3" class="opt">Steve Russell</label>
+<div class="perks"><input type="checkbox" class="f" id="fNightmare2-2"><label for="fNightmare2-2" class="perk">🎯 50:50</label><input type="checkbox" class="t" id="tNightmare2-2"><label for="tNightmare2-2" class="perk">💡 Hint</label></div><p class="hint">A physicist</p></fieldset>
+<fieldset class="q"><legend>Quest 3</legend><p>Who was the key creator of the Game Boy?</p>
+<input type="radio" name="Nightmare2-3" id="Nightmare2-3-0" class="a x"><label for="Nightmare2-3-0" class="opt">Ken Kutaragi</label>
+<input type="radio" name="Nightmare2-3" id="Nightmare2-3-1" class="a "><label for="Nightmare2-3-1" class="opt">Masayuki Uemura</label>
+<input type="radio" name="Nightmare2-3" id="Nightmare2-3-2" class="a ok"><label for="Nightmare2-3-2" class="opt">Gunpei Yokoi</label>
+<input type="radio" name="Nightmare2-3" id="Nightmare2-3-3" class="a x"><label for="Nightmare2-3-3" class="opt">Satoru Iwata</label>
+<div class="perks"><input type="checkbox" class="f" id="fNightmare2-3"><label for="fNightmare2-3" class="perk">🎯 50:50</label><input type="checkbox" class="t" id="tNightmare2-3"><label for="tNightmare2-3" class="perk">💡 Hint</label></div><p class="hint">He made Game and Watch</p></fieldset>
+<fieldset class="q"><legend>Quest 4</legend><p>Who is the father of the PlayStation?</p>
+<input type="radio" name="Nightmare2-4" id="Nightmare2-4-0" class="a ok"><label for="Nightmare2-4-0" class="opt">Ken Kutaragi</label>
+<input type="radio" name="Nightmare2-4" id="Nightmare2-4-1" class="a "><label for="Nightmare2-4-1" class="opt">Akio Morita</label>
+<input type="radio" name="Nightmare2-4" id="Nightmare2-4-2" class="a x"><label for="Nightmare2-4-2" class="opt">Mark Cerny</label>
+<input type="radio" name="Nightmare2-4" id="Nightmare2-4-3" class="a x"><label for="Nightmare2-4-3" class="opt">Gunpei Yokoi</label>
+<div class="perks"><input type="checkbox" class="f" id="fNightmare2-4"><label for="fNightmare2-4" class="perk">🎯 50:50</label><input type="checkbox" class="t" id="tNightmare2-4"><label for="tNightmare2-4" class="perk">💡 Hint</label></div><p class="hint">A Sony engineer, initials K.K.</p></fieldset>
+<fieldset class="q"><legend>Quest 5</legend><p>When was Donkey Kong released?</p>
+<input type="radio" name="Nightmare2-5" id="Nightmare2-5-0" class="a x"><label for="Nightmare2-5-0" class="opt">1985</label>
+<input type="radio" name="Nightmare2-5" id="Nightmare2-5-1" class="a ok"><label for="Nightmare2-5-1" class="opt">1981</label>
+<input type="radio" name="Nightmare2-5" id="Nightmare2-5-2" class="a x"><label for="Nightmare2-5-2" class="opt">1983</label>
+<input type="radio" name="Nightmare2-5" id="Nightmare2-5-3" class="a "><label for="Nightmare2-5-3" class="opt">1979</label>
+<div class="perks"><input type="checkbox" class="f" id="fNightmare2-5"><label for="fNightmare2-5" class="perk">🎯 50:50</label><input type="checkbox" class="t" id="tNightmare2-5"><label for="tNightmare2-5" class="perk">💡 Hint</label></div><p class="hint">Early 1980s</p></fieldset>
+<div class="result"><h3>Player profile</h3><p class="who"><span class="p0">🥷 Ninja</span><span class="p1">🧙 Wizard</span><span class="p2">🤖 Robot</span><span class="p3">👾 Alien</span></p><p class="score">Score: </p><p class="rank">Rank: </p><ul>
+<li class="first"><b>🩸 First Blood</b> Get quest 1 right</li>
+<li class="boss"><b>👹 Boss Slayer</b> Get quest 5 right</li>
+<li class="pure"><b>🧠 Pure Skill</b> Use no perks</li>
+<li class="champ"><b>👑 Pixel Champion</b> Score 5/5</li>
+<li class="champ"><b>😈 Nightmare King</b> Score 5/5 on Nightmare</li>
+<li class="untouch"><b>⚡ Untouchable</b> 5/5 with no perks</li>
+<li class="sharp"><b>🎯 Sharpshooter</b> Right answer after 50:50</li>
+<li class="never"><b>💪 Never Give Up</b> Finish with 0/5</li>
+<li class="champ"><b>💀 Nightmare Survivor</b> Beat Nightmare 5/5</li>
+</ul></div><p class="todo">Answer all 5 quests to see your profile.</p><button type="reset" class="btn">Play again</button></section>
+<section class="quiz" id="qNightmare3"><h2 class="Nightmare">Nightmare, set 3</h2>
+<fieldset class="q"><legend>Quest 1</legend><p>Who was the lead programmer of Spacewar!?</p>
+<input type="radio" name="Nightmare3-1" id="Nightmare3-1-0" class="a x"><label for="Nightmare3-1-0" class="opt">Ralph Baer</label>
+<input type="radio" name="Nightmare3-1" id="Nightmare3-1-1" class="a x"><label for="Nightmare3-1-1" class="opt">David Crane</label>
+<input type="radio" name="Nightmare3-1" id="Nightmare3-1-2" class="a "><label for="Nightmare3-1-2" class="opt">Allan Alcorn</label>
+<input type="radio" name="Nightmare3-1" id="Nightmare3-1-3" class="a ok"><label for="Nightmare3-1-3" class="opt">Steve Russell</label>
+<div class="perks"><input type="checkbox" class="f" id="fNightmare3-1"><label for="fNightmare3-1" class="perk">🎯 50:50</label><input type="checkbox" class="t" id="tNightmare3-1"><label for="tNightmare3-1" class="perk">💡 Hint</label></div><p class="hint">Nicknamed Slug</p></fieldset>
+<fieldset class="q"><legend>Quest 2</legend><p>Who engineered Pong?</p>
+<input type="radio" name="Nightmare3-2" id="Nightmare3-2-0" class="a x"><label for="Nightmare3-2-0" class="opt">Steve Wozniak</label>
+<input type="radio" name="Nightmare3-2" id="Nightmare3-2-1" class="a "><label for="Nightmare3-2-1" class="opt">Ralph Baer</label>
+<input type="radio" name="Nightmare3-2" id="Nightmare3-2-2" class="a ok"><label for="Nightmare3-2-2" class="opt">Allan Alcorn</label>
+<input type="radio" name="Nightmare3-2" id="Nightmare3-2-3" class="a x"><label for="Nightmare3-2-3" class="opt">Steve Russell</label>
+<div class="perks"><input type="checkbox" class="f" id="fNightmare3-2"><label for="fNightmare3-2" class="perk">🎯 50:50</label><input type="checkbox" class="t" id="tNightmare3-2"><label for="tNightmare3-2" class="perk">💡 Hint</label></div><p class="hint">Atari engineer, initials A.A.</p></fieldset>
+<fieldset class="q"><legend>Quest 3</legend><p>Who hid a secret message in Adventure?</p>
+<input type="radio" name="Nightmare3-3" id="Nightmare3-3-0" class="a ok"><label for="Nightmare3-3-0" class="opt">Warren Robinett</label>
+<input type="radio" name="Nightmare3-3" id="Nightmare3-3-1" class="a "><label for="Nightmare3-3-1" class="opt">Allan Alcorn</label>
+<input type="radio" name="Nightmare3-3" id="Nightmare3-3-2" class="a x"><label for="Nightmare3-3-2" class="opt">Nolan Bushnell</label>
+<input type="radio" name="Nightmare3-3" id="Nightmare3-3-3" class="a x"><label for="Nightmare3-3-3" class="opt">David Crane</label>
+<div class="perks"><input type="checkbox" class="f" id="fNightmare3-3"><label for="fNightmare3-3" class="perk">🎯 50:50</label><input type="checkbox" class="t" id="tNightmare3-3"><label for="tNightmare3-3" class="perk">💡 Hint</label></div><p class="hint">Initials W.R.</p></fieldset>
+<fieldset class="q"><legend>Quest 4</legend><p>First commercial arcade video game?</p>
+<input type="radio" name="Nightmare3-4" id="Nightmare3-4-0" class="a x"><label for="Nightmare3-4-0" class="opt">Asteroids</label>
+<input type="radio" name="Nightmare3-4" id="Nightmare3-4-1" class="a x"><label for="Nightmare3-4-1" class="opt">Breakout</label>
+<input type="radio" name="Nightmare3-4" id="Nightmare3-4-2" class="a ok"><label for="Nightmare3-4-2" class="opt">Computer Space</label>
+<input type="radio" name="Nightmare3-4" id="Nightmare3-4-3" class="a "><label for="Nightmare3-4-3" class="opt">Pong</label>
+<div class="perks"><input type="checkbox" class="f" id="fNightmare3-4"><label for="fNightmare3-4" class="perk">🎯 50:50</label><input type="checkbox" class="t" id="tNightmare3-4"><label for="tNightmare3-4" class="perk">💡 Hint</label></div><p class="hint">It came before Pong</p></fieldset>
+<fieldset class="q"><legend>Quest 5</legend><p>When did the Famicom launch?</p>
+<input type="radio" name="Nightmare3-5" id="Nightmare3-5-0" class="a x"><label for="Nightmare3-5-0" class="opt">1987</label>
+<input type="radio" name="Nightmare3-5" id="Nightmare3-5-1" class="a ok"><label for="Nightmare3-5-1" class="opt">1983</label>
+<input type="radio" name="Nightmare3-5" id="Nightmare3-5-2" class="a x"><label for="Nightmare3-5-2" class="opt">1985</label>
+<input type="radio" name="Nightmare3-5" id="Nightmare3-5-3" class="a "><label for="Nightmare3-5-3" class="opt">1980</label>
+<div class="perks"><input type="checkbox" class="f" id="fNightmare3-5"><label for="fNightmare3-5" class="perk">🎯 50:50</label><input type="checkbox" class="t" id="tNightmare3-5"><label for="tNightmare3-5" class="perk">💡 Hint</label></div><p class="hint">Early 1980s</p></fieldset>
+<div class="result"><h3>Player profile</h3><p class="who"><span class="p0">🥷 Ninja</span><span class="p1">🧙 Wizard</span><span class="p2">🤖 Robot</span><span class="p3">👾 Alien</span></p><p class="score">Score: </p><p class="rank">Rank: </p><ul>
+<li class="first"><b>🩸 First Blood</b> Get quest 1 right</li>
+<li class="boss"><b>👹 Boss Slayer</b> Get quest 5 right</li>
+<li class="pure"><b>🧠 Pure Skill</b> Use no perks</li>
+<li class="champ"><b>👑 Pixel Champion</b> Score 5/5</li>
+<li class="champ"><b>😈 Nightmare King</b> Score 5/5 on Nightmare</li>
+<li class="untouch"><b>⚡ Untouchable</b> 5/5 with no perks</li>
+<li class="sharp"><b>🎯 Sharpshooter</b> Right answer after 50:50</li>
+<li class="never"><b>💪 Never Give Up</b> Finish with 0/5</li>
+<li class="champ"><b>💀 Nightmare Survivor</b> Beat Nightmare 5/5</li>
+</ul></div><p class="todo">Answer all 5 quests to see your profile.</p><button type="reset" class="btn">Play again</button></section>
+</main></form></body></html>
